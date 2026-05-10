@@ -1,0 +1,47 @@
+{
+  "music_disc.13": {
+    "sounds": [
+      {
+        "name": "records/13",
+        "stream": true,
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "music_disc.11": {
+    "sounds": [
+      {
+        "name": "records/11",
+        "stream": true,
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "music_disc.ward": {
+    "sounds": [
+      {
+        "name": "records/ward",
+        "stream": true,
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "music_disc.lava_chicken": {
+    "sounds": [
+      {
+        "name": "records/music_disc_lava_chicken",
+        "stream": true,
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "music_disc.tears": {
+    "sounds": [
+      {
+        "name": "records/tears",
+        "stream": true,
+        "attenuation_distance": 16
+      }
+    ]
+  }
+}
